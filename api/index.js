@@ -1,6 +1,5 @@
 import { configDotenv } from "dotenv";
 import TelegramBot from "node-telegram-bot-api";
-import { Response } from "vercel";
 
 import mongoose, { Schema } from "mongoose";
 
